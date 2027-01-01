@@ -105,7 +105,7 @@ Reference: He et al., *Neural Collaborative Filtering*, WWW 2017, **Table 2, Mov
 | NeuMF (pretrained) | HR@10 | 71.77% | 73.00% | −1.23 |
 | NeuMF (pretrained) | NDCG@10 | 43.69% | 44.70% | −1.01 |
 
-![Comparison of the recorded run with the original NCF paper](MovieLens-1M/phase1_ml1m_results/paper_comparison.webp)
+![Comparison of the recorded run with the original NCF paper](MovieLens-1M/phase1_ml1m_results/paper_comparison.png)
 
 All four benchmark scores are within 1.23 percentage points of the paper's reported values. This is an independent PyTorch reimplementation with closely comparable results, **not an exact replication**. Differences in implementation, validation, model selection, negative handling, tie-breaking, and numerical behavior may affect reproducibility. Results are from one seed; statistical significance was not assessed.
 
@@ -115,11 +115,11 @@ HR@10 and NDCG@10 are ranking metrics, not classification accuracy. With one rel
 
 ### Training loss
 
-![BCE training loss by training stage](MovieLens-1M/phase1_ml1m_results/training_loss.webp)
+![BCE training loss by training stage](MovieLens-1M/phase1_ml1m_results/training_loss.png)
 
 ### Validation ranking performance
 
-![Validation HR and NDCG curves](MovieLens-1M/phase1_ml1m_results/validation_metrics.webp)
+![Validation HR and NDCG curves](MovieLens-1M/phase1_ml1m_results/validation_metrics.png)
 
 The CSV logs and plots provide the complete recorded learning curves. Validation ranking quality, rather than minimum training loss alone, determines the selected checkpoint.
 
